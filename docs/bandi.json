@@ -10,7 +10,7 @@
   "c": "Bologna (BO)",
   "km": 0,
   "s": "2026-12-27",
-  "gg": 17,
+  "gg": 16,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06618"
  },
@@ -25,7 +25,7 @@
   "c": "Bologna (BO)",
   "km": 0,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06344"
  },
@@ -40,7 +40,7 @@
   "c": "Bologna (BO)",
   "km": 0,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06311"
  },
@@ -55,7 +55,7 @@
   "c": "Bologna (BO)",
   "km": 0,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06312"
  },
@@ -70,7 +70,7 @@
   "c": "Bologna (BO)",
   "km": 0,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06314"
  },
@@ -85,7 +85,7 @@
   "c": "Modena (MO)",
   "km": 37,
   "s": "2026-12-13",
-  "gg": 3,
+  "gg": 2,
   "gu": "n. 88 del 13-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-13&atto.codiceRedazionale=26E06180"
  },
@@ -100,7 +100,7 @@
   "c": "Ferrara (FE)",
   "km": 44,
   "s": "2027-01-03",
-  "gg": 24,
+  "gg": 23,
   "gu": "n. 94 del 04-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-04&atto.codiceRedazionale=26E06703"
  },
@@ -115,7 +115,7 @@
   "c": "Ferrara (FE)",
   "km": 44,
   "s": "2026-12-31",
-  "gg": 21,
+  "gg": 20,
   "gu": "n. 93 del 01-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-01&atto.codiceRedazionale=26E06604"
  },
@@ -130,7 +130,7 @@
   "c": "Meldola (FC)",
   "km": 70,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06394"
  },
@@ -145,9 +145,24 @@
   "c": "Meldola (FC)",
   "km": 70,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06395"
+ },
+ {
+  "cod": "26E06722",
+  "e": "Azienda Ospedale Universita' di Padova",
+  "t": "CONCORSO (scad. 10 gennaio 2027)",
+  "tipo": "Selezione",
+  "i": "Dirigenza",
+  "a": "Tecnica/Logistica",
+  "n": null,
+  "c": "Padova (PD)",
+  "km": 110,
+  "s": "2027-01-10",
+  "gg": 30,
+  "gu": "n. 95 del 11-12-2026",
+  "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-11&atto.codiceRedazionale=26E06722"
  },
  {
   "cod": "26E06688",
@@ -160,7 +175,7 @@
   "c": "Padova (PD)",
   "km": 110,
   "s": "2026-12-31",
-  "gg": 21,
+  "gg": 20,
   "gu": "n. 93 del 01-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-01&atto.codiceRedazionale=26E06688"
  },
@@ -175,7 +190,7 @@
   "c": "Padova (PD)",
   "km": 110,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06429"
  },
@@ -190,7 +205,7 @@
   "c": "Padova (PD)",
   "km": 110,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06346"
  },
@@ -205,7 +220,7 @@
   "c": "Desenzano del Garda (BS)",
   "km": 125,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06390"
  },
@@ -220,7 +235,7 @@
   "c": "Piacenza (PC)",
   "km": 144,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06392"
  },
@@ -235,7 +250,7 @@
   "c": "Brescia (BS)",
   "km": 146,
   "s": "2027-01-03",
-  "gg": 24,
+  "gg": 23,
   "gu": "n. 94 del 04-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-04&atto.codiceRedazionale=26E06803"
  },
@@ -250,7 +265,7 @@
   "c": "Brescia (BS)",
   "km": 146,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06391"
  },
@@ -265,9 +280,24 @@
   "c": "Brescia (BS)",
   "km": 146,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06347"
+ },
+ {
+  "cod": "26E06845",
+  "e": "Azienda Socio Sanitaria Territoriale di Crema",
+  "t": "CONCORSO (scad. 10 gennaio 2027)",
+  "tipo": "Concorso",
+  "i": "Funzionari",
+  "a": "Tecnica/Logistica",
+  "n": null,
+  "c": "Crema (CR)",
+  "km": 162,
+  "s": "2027-01-10",
+  "gg": 30,
+  "gu": "n. 95 del 11-12-2026",
+  "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-11&atto.codiceRedazionale=26E06845"
  },
  {
   "cod": "26E06553",
@@ -280,7 +310,7 @@
   "c": "Trento (TN)",
   "km": 176,
   "s": "2026-12-11",
-  "gg": 1,
+  "gg": 0,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06553"
  },
@@ -295,7 +325,7 @@
   "c": "Trento (TN)",
   "km": 176,
   "s": "2026-12-11",
-  "gg": 1,
+  "gg": 0,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06554"
  },
@@ -340,9 +370,39 @@
   "c": "Perugia (PG)",
   "km": 176,
   "s": "2026-12-17",
-  "gg": 7,
+  "gg": 6,
   "gu": "n. 89 del 17-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-17&atto.codiceRedazionale=26E06255"
+ },
+ {
+  "cod": "26E06842",
+  "e": "Agenzia di Tutela della Salute di Bergamo",
+  "t": "CONCORSO (scad. 10 gennaio 2027)",
+  "tipo": "Concorso",
+  "i": "Dirigenza",
+  "a": "Informatica/Dati",
+  "n": null,
+  "c": "Bergamo (BG)",
+  "km": 187,
+  "s": "2027-01-10",
+  "gg": 30,
+  "gu": "n. 95 del 11-12-2026",
+  "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-11&atto.codiceRedazionale=26E06842"
+ },
+ {
+  "cod": "26E06731",
+  "e": "Azienda Socio-Sanitaria Territoriale Bergamo Est di Seriate",
+  "t": "CONCORSO (scad. 10 gennaio 2027)",
+  "tipo": "Concorso",
+  "i": "Funzionari",
+  "a": "Tecnica/Logistica",
+  "n": null,
+  "c": "Bergamo (BG)",
+  "km": 187,
+  "s": "2027-01-10",
+  "gg": 30,
+  "gu": "n. 95 del 11-12-2026",
+  "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-11&atto.codiceRedazionale=26E06731"
  },
  {
   "cod": "26E06495",
@@ -355,7 +415,7 @@
   "c": "Bergamo (BG)",
   "km": 187,
   "s": "2026-12-27",
-  "gg": 17,
+  "gg": 16,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06495"
  },
@@ -370,7 +430,7 @@
   "c": "Bergamo (BG)",
   "km": 187,
   "s": "2026-12-27",
-  "gg": 17,
+  "gg": 16,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06496"
  },
@@ -385,7 +445,7 @@
   "c": "Pavia (PV)",
   "km": 188,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06325"
  },
@@ -400,7 +460,7 @@
   "c": "Pavia (PV)",
   "km": 188,
   "s": "2026-12-17",
-  "gg": 7,
+  "gg": 6,
   "gu": "n. 89 del 17-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-17&atto.codiceRedazionale=26E06264"
  },
@@ -415,7 +475,7 @@
   "c": "Genova (GE)",
   "km": 191,
   "s": "2026-12-27",
-  "gg": 17,
+  "gg": 16,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06560"
  },
@@ -430,7 +490,7 @@
   "c": "Ancona (AN)",
   "km": 199,
   "s": "2026-12-13",
-  "gg": 3,
+  "gg": 2,
   "gu": "n. 88 del 13-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-13&atto.codiceRedazionale=26E06120"
  },
@@ -445,7 +505,7 @@
   "c": "Vimercate (MB)",
   "km": 199,
   "s": "2026-12-13",
-  "gg": 3,
+  "gg": 2,
   "gu": "n. 88 del 13-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-13&atto.codiceRedazionale=26E06138"
  },
@@ -460,7 +520,7 @@
   "c": "Milano (MI)",
   "km": 201,
   "s": "2026-12-27",
-  "gg": 17,
+  "gg": 16,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06504"
  },
@@ -475,7 +535,7 @@
   "c": "Milano (MI)",
   "km": 201,
   "s": "2026-12-27",
-  "gg": 17,
+  "gg": 16,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06505"
  },
@@ -490,7 +550,7 @@
   "c": "Milano (MI)",
   "km": 201,
   "s": "2026-12-27",
-  "gg": 17,
+  "gg": 16,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06532"
  },
@@ -505,7 +565,7 @@
   "c": "Milano (MI)",
   "km": 201,
   "s": "2026-12-13",
-  "gg": 3,
+  "gg": 2,
   "gu": "n. 88 del 13-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-13&atto.codiceRedazionale=26E06188"
  },
@@ -520,7 +580,7 @@
   "c": "Milano (MI)",
   "km": 201,
   "s": "2026-12-13",
-  "gg": 3,
+  "gg": 2,
   "gu": "n. 88 del 13-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-13&atto.codiceRedazionale=26E06189"
  },
@@ -535,7 +595,7 @@
   "c": "Monza (MB)",
   "km": 203,
   "s": "2026-12-27",
-  "gg": 17,
+  "gg": 16,
   "gu": "n. 92 del 27-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-27&atto.codiceRedazionale=26E06562"
  },
@@ -550,7 +610,7 @@
   "c": "Monza (MB)",
   "km": 203,
   "s": "2026-12-17",
-  "gg": 7,
+  "gg": 6,
   "gu": "n. 89 del 17-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-17&atto.codiceRedazionale=26E06277"
  },
@@ -565,9 +625,24 @@
   "c": "Montagna (BZ)",
   "km": 204,
   "s": "2026-12-17",
-  "gg": 7,
+  "gg": 6,
   "gu": "n. 89 del 17-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-17&atto.codiceRedazionale=26E06252"
+ },
+ {
+  "cod": "26E06721",
+  "e": "Azienda Sanitaria Locale del Verbano Cusio Ossola - Omegna",
+  "t": "CONCORSO (scad. 10 gennaio 2027)",
+  "tipo": "Concorso",
+  "i": "Funzionari",
+  "a": "Tecnica/Logistica",
+  "n": null,
+  "c": "Cusio (BG)",
+  "km": 215,
+  "s": "2027-01-10",
+  "gg": 30,
+  "gu": "n. 95 del 11-12-2026",
+  "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-11&atto.codiceRedazionale=26E06721"
  },
  {
   "cod": "26E06375",
@@ -580,7 +655,7 @@
   "c": "Cusio (BG)",
   "km": 215,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06375"
  },
@@ -595,7 +670,7 @@
   "c": "Garbagnate Milanese (MI)",
   "km": 215,
   "s": "2026-12-20",
-  "gg": 10,
+  "gg": 9,
   "gu": "n. 90 del 20-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-20&atto.codiceRedazionale=26E06315"
  },
@@ -610,9 +685,24 @@
   "c": "Pasian di Prato (UD)",
   "km": 225,
   "s": "2026-12-31",
-  "gg": 21,
+  "gg": 20,
   "gu": "n. 93 del 01-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-01&atto.codiceRedazionale=26E06591"
+ },
+ {
+  "cod": "26E06783",
+  "e": "Comune di Tricesimo",
+  "t": "CONCORSO (scad. 10 gennaio 2027)",
+  "tipo": "Concorso",
+  "i": "Istruttori",
+  "a": "Economico-finanziaria",
+  "n": null,
+  "c": "Tricesimo (UD)",
+  "km": 236,
+  "s": "2027-01-10",
+  "gg": 30,
+  "gu": "n. 95 del 11-12-2026",
+  "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-11&atto.codiceRedazionale=26E06783"
  },
  {
   "cod": "26E06770",
@@ -625,7 +715,7 @@
   "c": "Viterbo (VT)",
   "km": 239,
   "s": "2026-12-31",
-  "gg": 21,
+  "gg": 20,
   "gu": "n. 93 del 01-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-01&atto.codiceRedazionale=26E06770"
  },
@@ -640,7 +730,7 @@
   "c": "Viterbo (VT)",
   "km": 239,
   "s": "2026-12-31",
-  "gg": 21,
+  "gg": 20,
   "gu": "n. 93 del 01-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-01&atto.codiceRedazionale=26E06771"
  },
@@ -655,7 +745,7 @@
   "c": "Novara (NO)",
   "km": 239,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06547"
  },
@@ -670,9 +760,24 @@
   "c": "Varese (VA)",
   "km": 246,
   "s": "2026-12-13",
-  "gg": 3,
+  "gg": 2,
   "gu": "n. 88 del 13-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-13&atto.codiceRedazionale=26E06181"
+ },
+ {
+  "cod": "26E06720",
+  "e": "Azienda Sanitaria Locale At - Asti",
+  "t": "CONCORSO (scad. 10 gennaio 2027)",
+  "tipo": "Concorso",
+  "i": "Dirigenza",
+  "a": "Tecnica/Logistica",
+  "n": null,
+  "c": "Asti (AT)",
+  "km": 252,
+  "s": "2027-01-10",
+  "gg": 30,
+  "gu": "n. 95 del 11-12-2026",
+  "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-11&atto.codiceRedazionale=26E06720"
  },
  {
   "cod": "26E06741",
@@ -685,7 +790,7 @@
   "c": "Teramo (TE)",
   "km": 279,
   "s": "2027-01-03",
-  "gg": 24,
+  "gg": 23,
   "gu": "n. 94 del 04-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-04&atto.codiceRedazionale=26E06741"
  },
@@ -700,7 +805,7 @@
   "c": "Roma (RM)",
   "km": 304,
   "s": "2027-01-03",
-  "gg": 24,
+  "gg": 23,
   "gu": "n. 94 del 04-12-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-04&atto.codiceRedazionale=26E06774"
  },
@@ -715,7 +820,7 @@
   "c": "Napoli (NA)",
   "km": 471,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06461"
  },
@@ -730,8 +835,23 @@
   "c": "Napoli (NA)",
   "km": 471,
   "s": "2026-12-24",
-  "gg": 14,
+  "gg": 13,
   "gu": "n. 91 del 24-11-2026",
   "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-24&atto.codiceRedazionale=26E06462"
+ },
+ {
+  "cod": "26E06667",
+  "e": "Ministero della Difesa",
+  "t": "CONCORSO",
+  "tipo": "Selezione",
+  "i": "Istruttori",
+  "a": "Amministrativa",
+  "n": null,
+  "c": null,
+  "km": null,
+  "s": null,
+  "gg": null,
+  "gu": "n. 95 del 11-12-2026",
+  "u": "https://www.gazzettaufficiale.it/atto/concorsi/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-12-11&atto.codiceRedazionale=26E06667"
  }
 ]
